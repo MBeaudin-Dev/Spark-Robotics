@@ -1,8 +1,4 @@
-#pragma once
-
 using namespace vex;
-
-extern competition Competition;
 
 bool checkCompetitionConnected();
 

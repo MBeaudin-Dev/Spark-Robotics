@@ -11,9 +11,6 @@
 
 using namespace vex;
 
-// A global instance of competition
-competition Competition;
-
 // Devices are defined in src/robot-config.cpp and declared in
 // include/robot-config.h
 
@@ -82,21 +79,7 @@ void run_usercontrol(void) {
 // Main will set up the competition functions and callbacks.
 //
 int main() {
-  if (checkCompetitionConnected()) { 
-    //Runs default if competition switch is connected
-    Competition.autonomous(run_autonomous);
-    Competition.drivercontrol(run_usercontrol);
-    pre_auton();
-
-  } else {
-    //Runs timers if competition switch is not connected
     pre_auton();
     runTimerControl();
 
-  }
-
-  // Prevent main from exiting with an infinite loop.
-  while (true) {
-    wait(100, msec);
-  }
 }

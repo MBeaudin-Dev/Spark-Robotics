@@ -2,10 +2,6 @@
 
 using namespace vex;
 
-bool checkCompetitionConnected() {
-  return Competition.isCompetitionSwitch() || Competition.isFieldControl(); //Checks if competition switch is connected
-}
-
 void runTimerControl() {
   while (true) {
     //Wait for A to be pressed and released, then run autonomous for 0:15.
