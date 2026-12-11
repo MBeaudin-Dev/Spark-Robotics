@@ -11,5 +11,5 @@ bool checkCompetitionConnected();
 void runTimerControl();
 
 // Defined in main.cpp.
-void autonomous();
-void usercontrol();
+void run_autonomous();
+void run_usercontrol();

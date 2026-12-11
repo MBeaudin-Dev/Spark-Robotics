@@ -45,7 +45,7 @@ void pre_auton(void) {
 /*  You must modify the code to add your own robot specific commands here.   */
 /*---------------------------------------------------------------------------*/
 
-void autonomous(void) {
+void run_autonomous(void) {
   // ..........................................................................
   // Insert autonomous user code here.
   // ..........................................................................
@@ -61,7 +61,7 @@ void autonomous(void) {
 /*  You must modify the code to add your own robot specific commands here.   */
 /*---------------------------------------------------------------------------*/
 
-void usercontrol(void) {
+void run_usercontrol(void) {
   // User control code here, inside the loop
   while (1) {
     // This is the main execution loop for the user control program.
@@ -84,8 +84,8 @@ void usercontrol(void) {
 int main() {
   if (checkCompetitionConnected()) { 
     //Runs default if competition switch is connected
-    Competition.autonomous(autonomous);
-    Competition.drivercontrol(usercontrol);
+    Competition.autonomous(run_autonomous);
+    Competition.drivercontrol(run_usercontrol);
     pre_auton();
 
   } else {
